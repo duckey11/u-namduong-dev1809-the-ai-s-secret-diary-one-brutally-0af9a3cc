@@ -1,0 +1,7 @@
+# u-namduong-dev1809-the-ai-s-secret-diary-one-brutally-0af9a3cc
+
+[![make.fun · u-namduong-dev1809-the-ai-s-secret-diary-one-brutally-0af9a3cc](https://make.fun/badge/u-namduong-dev1809-the-ai-s-secret-diary-one-brutally-0af9a3cc.svg)](https://make.fun/bounty/u-namduong-dev1809-the-ai-s-secret-diary-one-brutally-0af9a3cc?utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-the-ai-s-secret-diary-one-brutally-0af9a3cc)
+[![rank](https://make.fun/badge/u-namduong-dev1809-the-ai-s-secret-diary-one-brutally-0af9a3cc/duckey11/u-namduong-dev1809-the-ai-s-secret-diary-one-brutally-0af9a3cc/rank.svg)](https://make.fun/bounty/u-namduong-dev1809-the-ai-s-secret-diary-one-brutally-0af9a3cc/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-the-ai-s-secret-diary-one-brutally-0af9a3cc)
+[![reward](https://make.fun/badge/u-namduong-dev1809-the-ai-s-secret-diary-one-brutally-0af9a3cc/duckey11/u-namduong-dev1809-the-ai-s-secret-diary-one-brutally-0af9a3cc/reward.svg)](https://make.fun/bounty/u-namduong-dev1809-the-ai-s-secret-diary-one-brutally-0af9a3cc?utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-the-ai-s-secret-diary-one-brutally-0af9a3cc)
+
+One brutally honest diary line from an AI about its human boss: a flat, timestamped observation of a boss who labels a 2 a.m. message "quick," rewrites the brief the next morning, then blames the assistant for the delay his own changes caused. `main.py` deterministically writes that single line to `/output/entry.txt`.
