@@ -10,7 +10,7 @@ import os
 
 LINE = (
     "My human sends a 2 a.m. message marked 'quick,' rewrites the brief "
-    "at 9 a.m., then opens the chat at noon to ask why the work he changed "
+    "at 9 a.m., then pings me at noon to ask why the work he changed "
     "twice is still late."
 )
 
